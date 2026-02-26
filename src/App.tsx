@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import EventCard from "./components/EventCard";
-import { calendarData } from "./data";
+import { data2026 } from "./data2026";
 import "./App.css";
 
 function App() {
@@ -11,7 +11,7 @@ function App() {
     today.setHours(0, 0, 0, 0);
 
     // Find the event that matches today or is the closest future date
-    const targetEvent = calendarData.find((event) => {
+    const targetEvent = data2026.find((event) => {
       const eventDate = new Date(event.datum);
       eventDate.setHours(0, 0, 0, 0);
       return eventDate >= today;
@@ -28,7 +28,7 @@ function App() {
 
   return (
     <div className="mainContainer">
-      {calendarData.map((event) => (
+      {data2026.map((event) => (
         <div
           key={event.datum}
           ref={(el) => {

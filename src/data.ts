@@ -27,6 +27,7 @@ export interface LiveStreamAssignment {
 
 export interface ServiceAssignment {
   datum: string;
+  comment?: string;
   botschaft: string;
   botschaftAuswartig: botschaftAuswartigAssignment[] | null;
   programmleiter: string;
@@ -37,7 +38,7 @@ export interface ServiceAssignment {
   pianistin: string;
   praludium?: string;
   extraNumer?: string;
-  lobgesangKinder: string;
+  lobgesangKinder?: string;
   ssPianistinErwachsene?: string;
   ssGesangErwachsene?: string;
   ssGesangHelfer?: sangerHalferAssignment[];
@@ -126,7 +127,7 @@ export const calendarData: ServiceAssignment[] = [
     ssGesangErwachsene: "Peter & Susie W.",
     ssGesangHelfer: [
       ...sangerHalferData.filter(
-        (s) => s.gruppe === 1 || s.gruppe === 2 || s.gruppe === 4
+        (s) => s.gruppe === 1 || s.gruppe === 2 || s.gruppe === 4,
       ),
     ],
     sound: [...soundData.filter((s) => s.gruppe === 1)],
