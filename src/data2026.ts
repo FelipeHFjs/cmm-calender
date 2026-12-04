@@ -907,7 +907,7 @@ export const data2026: ServiceAssignment[] = [
     extraNumer: "Yessenia N.",
     lobgesangKinder: "Yanet F.",
     sound: [...soundData.filter((s) => s.gruppe === 2)],
-    liveStream: [...liveStreamData.filter((l) => l.gruppe === 1)],
+    liveStream: [...liveStreamData.filter((l) => l.gruppe === 3)],
   },
   {
     datum: "2026-12-20",
@@ -924,7 +924,7 @@ export const data2026: ServiceAssignment[] = [
     extraNumer: "Aracely T.",
     lobgesangKinder: "Yanet F.",
     sound: [...soundData.filter((s) => s.gruppe === 1)],
-    liveStream: [...liveStreamData.filter((l) => l.gruppe === 2)],
+    liveStream: [...liveStreamData.filter((l) => l.gruppe === 1)],
   },
   {
     datum: "2026-12-25",
@@ -940,7 +940,7 @@ export const data2026: ServiceAssignment[] = [
     praludium: "Anny Neufeld",
     extraNumer: "Victoria Froesse",
     sound: [...soundData.filter((s) => s.gruppe === 1)],
-    liveStream: [...liveStreamData.filter((l) => l.gruppe === 1)],
+    liveStream: [...liveStreamData.filter((l) => l.gruppe === 2)],
   },
   {
     datum: "2026-12-27",
@@ -956,7 +956,7 @@ export const data2026: ServiceAssignment[] = [
     extraNumer: "Olivia W.",
     lobgesangKinder: "Yanet F.",
     sound: [...soundData.filter((s) => s.gruppe === 2)],
-    liveStream: [...liveStreamData.filter((l) => l.gruppe === 2)],
+    liveStream: [...liveStreamData.filter((l) => l.gruppe === 3)],
   },
   {
     datum: "2026-12-31",
@@ -972,7 +972,7 @@ export const data2026: ServiceAssignment[] = [
     praludium: "Paulina W.",
     extraNumer: "Jahrabschluss",
     sound: [...soundData.filter((s) => s.gruppe === 2)],
-    liveStream: [...liveStreamData.filter((l) => l.gruppe === 2)],
+    liveStream: [...liveStreamData.filter((l) => l.gruppe === 1)],
   },
   {
     datum: "2027-01-03",
@@ -994,7 +994,7 @@ export const data2026: ServiceAssignment[] = [
       ...sangerHalferData.filter((s) => s.gruppe === 3),
     ],
     sound: [...soundData.filter((s) => s.gruppe === 1)],
-    liveStream: [...liveStreamData.filter((l) => l.gruppe === 3)],
+    liveStream: [...liveStreamData.filter((l) => l.gruppe === 2)],
   },
   /*{
     datum: "2027-01-10",
